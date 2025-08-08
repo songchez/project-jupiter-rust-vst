@@ -10,3 +10,4 @@ cookiecutter gh:robbert-vdh/nih-plug-template
 
 Check out the generated project's readme for building instructions.
 # project-jupiter-rust-vst
+# project-jupiter-rust-vst
